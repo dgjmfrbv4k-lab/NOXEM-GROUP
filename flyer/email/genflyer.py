@@ -120,6 +120,11 @@ T['fr'] = dict(
      ("*Payment terms subject to our credit insurer's approval of your company. Indicative price, full container. NOXEM GROUP SAS, Lyon, France.", '*Conditions de paiement sous réserve de l\'accord de notre assureur-crédit sur votre société. Conteneur complet. NOXEM GROUP SAS, Lyon, France.')])
 PRICE_BOX['fr'] = ('Votre meilleur prix, livré', 'Demandez votre devis<br>conteneur complet · 0 % d\'acompte')
 
+SEG['en']['industrie']=('manufacturing equipment that uses glass, such as display cases, refrigeration and appliances','clear and extra-clear float glass, tempered and low-e glass, cut to your sizes')
+SEG['es']['industrie']=('la fabricación de equipos con vidrio, como vitrinas, refrigeración y electrodomésticos','vidrio float claro y extraclaro, templado y low-e, cortado a sus medidas')
+SEG['pt']['industrie']=('a fabricação de equipamentos com vidro, como expositores, refrigeração e eletrodomésticos','vidro float incolor e extraclaro, temperado e low-e, cortado nas suas medidas')
+SEG['fr']['industrie']=('la fabrication d\'équipements intégrant du verre, comme les vitrines, le froid et l\'électroménager','verre float clair et extra-clair, trempé et low-e, coupé à vos dimensions')
+
 
 def build(c, raw=False):
     l = c['lang'] if c['lang'] in T else 'en'
