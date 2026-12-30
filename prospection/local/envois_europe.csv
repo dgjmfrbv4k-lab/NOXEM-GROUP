@@ -160,3 +160,198 @@ date;pays;region;entreprise;ville;site;email;contact_name;contact_role;email_typ
 2026-12-26;Grèce;Attique (Pirée);Baila Glass;Nikaia, Pirée;bailaglass.gr;sales@bailaglass.gr;;;generic;Piraeus;EN;Baila Glass – float glass CIF Piraeus, 0 % deposit
 2026-12-26;Grèce;Grèce continentale (Macédoine);Koutkoudis Glass;Thessalonique;koutkoudis.gr;info@koutkoudis.gr;Koutkoudis;Propriétaire;generic;Thessaloniki;EN;Koutkoudis Glass – flat glass CIF Thessaloniki, 0 % deposit
 2026-12-26;Grèce;Attique (Pirée);Afoi V. Tourkomeni E.E.;Peristeri, Athènes;tourkomenis.gr;info@tourkomenis.gr;Frères Tourkomenis;Propriétaires;generic;Piraeus;EN;Afoi Tourkomeni – flat glass CIF Piraeus, 0 % deposit
+2026-12-30;Espagne;Cataluña;Cristalería Juventud;Sant Boi de Llobregat;https://cristaleriajuventud.com;cristaleriajuventud@cristaleriajuventud.com;;;generic;Barcelona;es;Cristalería Juventud: vidrio plano CIF Barcelona, 0 % de anticipo
+2026-12-30;Espagne;Galicia;Cristalería San Juan;Narón;https://csanjuan.com;info@csanjuan.com;;;generic;A Coruña;es;Cristalería San Juan: vidrio plano CIF A Coruña, 0 % de anticipo
+2026-12-30;Espagne;Andalucía;Devitro Europa;Peligros;https://devitroeuropa.com;administracion@devitroeuropa.com;;;generic;Algeciras;es;Devitro Europa: vidrio plano CIF Algeciras, 0 % de anticipo
+2026-12-30;Espagne;País Vasco;Cristalería Errasti;Arrasate-Mondragón;https://errastik.com;cristaleria@errastik.com;;;generic;Bilbao;es;Cristalería Errasti: vidrio plano CIF Bilbao, 0 % de anticipo
+2026-12-30;Espagne;Madrid;Hercoviglass;Alcorcón;https://hercoviglass.com;hercoviglass@hercoviglass.com;;;generic;Valencia;es;Hercoviglass: vidrio plano CIF Valencia, 0 % de anticipo
+2026-12-30;Espagne;Comunidad Valenciana;Cristalería Raul;Sedaví;https://cristaleriaraul.com;info@cristaleriaraul.com;;;generic;Valencia;es;Cristalería Raul: vidrio plano CIF Valencia, 0 % de anticipo
+2026-12-30;Espagne;Cataluña;Cristalerías Martorell;Martorell;https://cristaleriasmartorell.com;info@cristaleriasmartorell.com;;;generic;Barcelona;es;Cristalerías Martorell: vidrio plano CIF Barcelona, 0 % de anticipo
+2026-12-30;Espagne;Comunidad Valenciana;Cristalería Soler;Valencia;https://cristaleriasoler.net;correo@cristaleriasoler.net;;;generic;Valencia;es;Cristalería Soler: vidrio plano CIF Valencia, 0 % de anticipo
+2026-12-30;Espagne;Aragón;Cristal Europa;Zaragoza;https://cristaleuropa.com;europa@cristaleuropa.com;;;generic;Barcelona;es;Cristal Europa: vidrio plano CIF Barcelona, 0 % de anticipo
+2026-12-30;Espagne;Comunidad Valenciana;Odico 2015;Catral;https://odico2015.es;odico2015@tucortinadecristal.com;;;generic;Alicante;es;Odico 2015: vidrio plano CIF Alicante, 0 % de anticipo
+2026-12-30;Espagne;Comunidad Valenciana;Santa Bárbara Decor Innovaciones;Alicante;https://santabarbaradecor.com;info@santabarbaradecor.com;;;generic;Alicante;es;Santa Bárbara Decor Innovaciones: vidrio plano CIF Alicante, 0 % de anticipo
+2026-12-30;Espagne;Murcia;Cristalería Alcaraz;Cartagena;https://cristaleriaalcarazsl.com;info@cristaleriaalcarazsl.com;;;generic;Cartagena;es;Cristalería Alcaraz: vidrio plano CIF Cartagena, 0 % de anticipo
+2026-12-30;Espagne;Asturias;Cristalería Sahagún;Avilés;https://cristaleriasahagun.es;info@cristaleriasahagun.es;;;generic;Gijón;es;Cristalería Sahagún: vidrio plano CIF Gijón, 0 % de anticipo
+2026-12-30;Espagne;Galicia;Energy Queen;A Coruña;https://energyqueen.es;info@energyqueen.es;;;generic;A Coruña;es;Energy Queen: vidrio plano CIF A Coruña, 0 % de anticipo
+2026-12-30;Espagne;Cataluña;Crirtalla;Sabadell;https://crirtalla.com;info@crirtalla.com;;;generic;Barcelona;es;Crirtalla: vidrio plano CIF Barcelona, 0 % de anticipo
+2026-12-30;Espagne;Cataluña;Cristalería Conesa;Badalona;https://cristaleriaconesa.com;info@cristaleriaconesa.com;;;generic;Barcelona;es;Cristalería Conesa: vidrio plano CIF Barcelona, 0 % de anticipo
+2026-12-30;Espagne;Cataluña;N. Corbalan;Premià de Mar;https://ncorbalan.com;contacto@ncorbalan.com;;;generic;Barcelona;es;N. Corbalan: vidrio plano CIF Barcelona, 0 % de anticipo
+2026-12-30;Espagne;Cataluña;Cristalleries Castro;Mataró;https://cristalleriescastro.com;carme@cristalleriescastro.com;Carme;;direct;Barcelona;es;Cristalleries Castro: vidrio plano CIF Barcelona, 0 % de anticipo
+2026-12-30;Espagne;Galicia;Cristalería Viguesa;Vigo;https://cristaleriaviguesa.com;cristaleriaviguesa@cristaleriaviguesa.com;;;generic;Vigo;es;Cristalería Viguesa: vidrio plano CIF Vigo, 0 % de anticipo
+2026-12-30;Espagne;Andalucía;Cristalería Granados;Málaga;https://cristaleriagranados.com;info@cristaleriagranados.com;;;generic;Málaga;es;Cristalería Granados: vidrio plano CIF Málaga, 0 % de anticipo
+2026-12-30;Espagne;Andalucía;Cristalería Fuengirola;Mijas;https://cristaleriafuengirola.com;info@cristaleriafuengirola.com;Juan Porras Gámez (fundador, cité);Fundador / empresario;generic;Málaga;es;Cristalería Fuengirola: vidrio plano CIF Málaga, 0 % de anticipo
+2026-12-30;Espagne;Asturias;Aluminios del Norte;Gijón;https://aluminiosdelnorte.es;info@aluminiosdelnorte.es;;;generic;Gijón;es;Aluminios del Norte: vidrio plano CIF Gijón, 0 % de anticipo
+2026-12-30;Espagne;Aragón;Cerramientos Integrales;Zaragoza;https://cerramientosintegrales.es;info@cerramientosintegrales.es;;;generic;Barcelona;es;Cerramientos Integrales: vidrio plano CIF Barcelona, 0 % de anticipo
+2026-12-30;Espagne;País Vasco;New Habitat Cerramientos;Bilbao;https://newhabitatcerramientos.com;info@newhabitatcerramientos.com;;;generic;Bilbao;es;New Habitat Cerramientos: vidrio plano CIF Bilbao, 0 % de anticipo
+2026-12-30;Espagne;Andalucía;Solcris;Málaga;https://solcris.es;info@solcris.es;;;generic;Málaga;es;Solcris: vidrio plano CIF Málaga, 0 % de anticipo
+2026-12-30;Espagne;Galicia;Vidrería Valadares;Vigo;https://vidreriavaladares.es;presupuestos@vidreriavaladares.es;;;generic;Vigo;es;Vidrería Valadares: vidrio plano CIF Vigo, 0 % de anticipo
+2026-12-30;Espagne;Galicia;Cristalería Arte;Gondomar;https://cristaleriaarte.com;info@cristartevigo.com;;;generic;Vigo;es;Cristalería Arte: vidrio plano CIF Vigo, 0 % de anticipo
+2026-12-30;Espagne;País Vasco;Cristalería Hegon;Bilbao;https://cristaleriahegon.com;info@cristaleriahegon.com;;;generic;Bilbao;es;Cristalería Hegon: vidrio plano CIF Bilbao, 0 % de anticipo
+2026-12-30;Espagne;País Vasco;Cristalería Muskiz Basurto;Valle de Trápaga;https://cristaleriamuskizbasurto.com;cristaleria@muskizbasurto.com;;;generic;Bilbao;es;Cristalería Muskiz Basurto: vidrio plano CIF Bilbao, 0 % de anticipo
+2026-12-30;Espagne;País Vasco;Cristalería Kasune;Urduliz;https://cristaleriakasune.com;info@cristaleriakasune.com;;;generic;Bilbao;es;Cristalería Kasune: vidrio plano CIF Bilbao, 0 % de anticipo
+2026-12-30;Espagne;Galicia;Cristalería Condado;Ponteareas;https://cristaleriacondado.com;info@cristaleriacondado.com;;;generic;Vigo;es;Cristalería Condado: vidrio plano CIF Vigo, 0 % de anticipo
+2026-12-30;Espagne;Comunidad Valenciana;Cristalería Araez;Elche;https://cristaleriaaraez.net;expo@cristaleriaaraez.es;;;generic;Alicante;es;Cristalería Araez: vidrio plano CIF Alicante, 0 % de anticipo
+2026-12-30;Espagne;Murcia;Ckristalart;Murcia;https://ckristalart.com;info@ckristalart.com;;;generic;Cartagena;es;Ckristalart: vidrio plano CIF Cartagena, 0 % de anticipo
+2026-12-30;Espagne;Comunidad Valenciana;Levantina de Acristalamientos;Valencia;https://cristalerialevantina.com;info@levantinadeacristalamientos.com;;;generic;Valencia;es;Levantina de Acristalamientos: vidrio plano CIF Valencia, 0 % de anticipo
+2026-12-30;Espagne;Comunidad Valenciana;Cristalería SM Aluminio;San Vicente del Raspeig;https://cristaleriasmaluminio.es;info@cristaleriasmaluminio.es;;;generic;Alicante;es;Cristalería SM Aluminio: vidrio plano CIF Alicante, 0 % de anticipo
+2026-12-30;Espagne;Asturias;Cristalar Asturias;Siero;https://cortinadecristalasturias.es;info@cristalar.es;;;generic;Gijón;es;Cristalar Asturias: vidrio plano CIF Gijón, 0 % de anticipo
+2026-12-30;Grèce;Thessaly;ALPLAN;Larissa;alplan.gr;alplan@otenet.gr;;;generic;Volos;EN;ALPLAN: glass by the container, CIF Volos, 0 % deposit
+2026-12-30;Grèce;Thessaly;Goulliaras Koufomata;Larissa;koufomatalarisa.gr;info@koufomatalarisa.gr;;;generic;Volos;EN;Goulliaras Koufomata: glass by the container, CIF Volos, 0 % deposit
+2026-12-30;Grèce;Thessaly;Alustik;Tyrnavos;alustik.gr;alustik@gmail.com;;;generic;Volos;EN;Alustik: glass by the container, CIF Volos, 0 % deposit
+2026-12-30;Grèce;Thessaly;Synthesis;Larissa;synthesis-doors.gr;sales@synthesis-doors.gr;;;generic;Volos;EN;Synthesis: glass by the container, CIF Volos, 0 % deposit
+2026-12-30;Grèce;Thessaly;Alupat;Trikala;alupat.com.gr;alupat@otenet.gr;;;generic;Volos;EN;Alupat: glass by the container, CIF Volos, 0 % deposit
+2026-12-30;Grèce;Thessaly;Alouxil;Trikala;alouxil.com;info@alouxil.com;Sotiris Geladaris;Owner;generic;Volos;EN;Alouxil: glass by the container, CIF Volos, 0 % deposit
+2026-12-30;Grèce;Evia (Central Greece);CENTER-AL;Chalkida;center-al.gr;info@center-al.gr;;;generic;Piraeus;EN;CENTER-AL: glass by the container, CIF Piraeus, 0 % deposit
+2026-12-30;Grèce;Evia (Central Greece);Aldoor;Chalkida;aldoor.gr;info@aldoor.gr;;;generic;Piraeus;EN;Aldoor: glass by the container, CIF Piraeus, 0 % deposit
+2026-12-30;Grèce;Evia (Central Greece);Kouseris;Chalkida;kkouseris.gr;info@kkouseris.gr;;;generic;Piraeus;EN;Kouseris: glass by the container, CIF Piraeus, 0 % deposit
+2026-12-30;Grèce;Crete;Vomvolakis Innovative Aluminium Systems;Chania;vomvolakis.gr;sales@vomvolakis.gr;;;generic;Heraklion;EN;Vomvolakis: glass by the container, CIF Heraklion, 0 % deposit
+2026-12-30;Grèce;Crete;Nealoumin Pantermarakis;Heraklion;nealoumin.gr;nealoumin@yahoo.com;Pantermarakis;;generic;Heraklion;EN;Nealoumin Pantermarakis: glass by the container, CIF Heraklion, 0 % deposit
+2026-12-30;Grèce;Crete;Stelios Giannakakis Aluminium;Heraklion;giannakakis-stellios-gr.webnode.gr;stegiannakakis@gmail.com;Stelios Giannakakis;Owner;direct;Heraklion;EN;Stelios Giannakakis Aluminium: glass by the container, CIF Heraklion, 0 % deposit
+2026-12-30;Grèce;Central Macedonia;Alex Door;Thessaloniki;alexdoor.com;alexdoor@alexdoor.com;;;generic;Thessaloniki;EN;Alex Door: glass by the container, CIF Thessaloniki, 0 % deposit
+2026-12-30;Grèce;Eastern Macedonia;Evotherm;Drama;evotherm.gr;info@evotherm.gr;;;generic;Kavala;EN;Evotherm: glass by the container, CIF Kavala, 0 % deposit
+2026-12-30;Grèce;Eastern Macedonia;YDRAMA S.A.;Drama;ydrama.com;ydrama2@gmail.com;;;generic;Kavala;EN;YDRAMA S.A.: glass by the container, CIF Kavala, 0 % deposit
+2026-12-30;Grèce;Eastern Macedonia;Yalos Drama;Drama;yalosdramas.gr;info@yalosdramas.gr;;;generic;Kavala;EN;Yalos Drama: glass by the container, CIF Kavala, 0 % deposit
+2026-12-30;Grèce;Crete;Econorm;Ierapetra;econorm.gr;info@econorm.gr;;;generic;Heraklion;EN;Econorm: glass by the container, CIF Heraklion, 0 % deposit
+2026-12-30;Grèce;Peloponnese;Ifaistos;Kalamata;ifaistos.gr;ifaistos1967@gmail.com;;;generic;Piraeus;EN;Ifaistos: glass by the container, CIF Piraeus, 0 % deposit
+2026-12-30;Grèce;Central Macedonia;AluminPro;Edessa;aluminpro.gr;info@aluminpro.gr;;;generic;Thessaloniki;EN;AluminPro: glass by the container, CIF Thessaloniki, 0 % deposit
+2026-12-30;Grèce;Central Macedonia;Koufomata Raptopoulou;Giannitsa;koufomataraptopoulou.gr;raptopoulou.a2@gmail.com;A. Raptopoulou;Owner;direct;Thessaloniki;EN;Koufomata Raptopoulou: glass by the container, CIF Thessaloniki, 0 % deposit
+2026-12-30;Grèce;Central Macedonia;Afoi Meimaridi O.E.;Veria;meimaridis.gr;info@meimaridis.gr;;;generic;Thessaloniki;EN;Afoi Meimaridi O.E.: glass by the container, CIF Thessaloniki, 0 % deposit
+2026-12-30;Grèce;Central Macedonia;PD Doors;Katerini;pd-doors.gr;sales@pd-doors.gr;;;generic;Thessaloniki;EN;PD Doors: glass by the container, CIF Thessaloniki, 0 % deposit
+2026-12-30;Grèce;Central Greece;Loukos S.A.;Thiva;loukos-ae.gr;info@loukos-ae.gr;;;generic;Piraeus;EN;Loukos S.A.: glass by the container, CIF Piraeus, 0 % deposit
+2026-12-30;Grèce;Central Macedonia;Metal Plus;Serres;metalplus.gr;info@metalplus.gr;;;generic;Thessaloniki;EN;Metal Plus: glass by the container, CIF Thessaloniki, 0 % deposit
+2026-12-30;Grèce;Attica;e-koufomata.gr;Athens;e-koufomata.gr;sales@e-koufomata.gr;;;generic;Piraeus;EN;e-koufomata.gr: glass by the container, CIF Piraeus, 0 % deposit
+2026-12-30;Grèce;Evia (Central Greece);Sbiliris;Chalkida;sbiliris.gr;info@smpiliris.gr;;;generic;Piraeus;EN;Sbiliris: glass by the container, CIF Piraeus, 0 % deposit
+2026-12-30;Grèce;Western Greece;Xristaloumin;Agrinio;xristaloumin.com;agrinioxristaloumin@gmail.com;;;generic;Patras;EN;Xristaloumin: glass by the container, CIF Patras, 0 % deposit
+2026-12-30;Grèce;Lesbos (North Aegean);Windoors Tragakis;Mytilene;windoors-tragakis.gr;windoorstragakis@gmail.com;Kostas Tragakis;Owner;direct;Mytilene;EN;Windoors Tragakis: glass by the container, CIF Mytilene, 0 % deposit
+2026-12-30;Grèce;Cyclades;Alutec;Syros;alutec.gr;alutec.oe@gmail.com;;;generic;Syros;EN;Alutec: glass by the container, CIF Syros, 0 % deposit
+2026-12-30;Grèce;Thessaly;Synmetal;Elassona;synmetal.gr;info@synmetal.gr;;;generic;Volos;EN;Synmetal: glass by the container, CIF Volos, 0 % deposit
+2026-12-30;Grèce;Central Macedonia;SIGN.AL Kafestidis S.A.;Serres;kafestidis.gr;info@kafestidis.gr;;;generic;Thessaloniki;EN;SIGN.AL Kafestidis S.A.: glass by the container, CIF Thessaloniki, 0 % deposit
+2026-12-30;Grèce;Western Greece;Vasilis Nikoletas Aluminium;Agrinio;nikoletas.gr;info@nikoletas.gr;Vasilis Nikoletas;Owner;generic;Patras;EN;Vasilis Nikoletas Aluminium: glass by the container, CIF Patras, 0 % deposit
+2026-12-30;Grèce;Thessaly;Tselios Aluminium Systems;Karditsa;tselios.com.gr;info@tselios.com.gr;;;generic;Volos;EN;Tselios Aluminium Systems: glass by the container, CIF Volos, 0 % deposit
+2026-12-30;Grèce;Attica;Ch. Mitrogiannis – I. Tsiamas S.A.;Kifisia;m-tglass.gr;info@m-tglass.gr;Ch. Mitrogiannis, I. Tsiamas;Partners;generic;Piraeus;EN;Ch. Mitrogiannis – I. Tsiamas S.A.: glass by the container, CIF Piraeus, 0 % deposit
+2026-12-30;Italie;Marche;Vetro Marche Snc;Osimo;vetromarche.it;direzione@vetromarchesnc.com;G. Cardellini;Direzione (socio);direct;Ancona;it;Vetro Marche – vetro piano CIF Ancona, 0 % di acconto
+2026-12-30;Italie;Lazio;Vetreria Montemario;Roma;vetreriamontemario.com;natalepao@tiscali.it;;adresse nominative (seule publiée);direct;Civitavecchia;it;Vetreria Montemario – vetro piano CIF Civitavecchia, 0 % di acconto
+2026-12-30;Italie;Campania;Vetreria Maglio Srl;Battipaglia;vetreriamaglio.it;info@vetreriamaglio.it;;;generic;Salerno;it;Vetreria Maglio – vetro piano CIF Salerno, 0 % di acconto
+2026-12-30;Italie;Puglia;Serramenti F.lli Teofilo Srl;Polignano a Mare;teofilosrl.it;giuseppe@teofilosrl.it;Giuseppe Teofilo;General Manager;direct;Bari;it;F.lli Teofilo – vetro piano CIF Bari, 0 % di acconto
+2026-12-30;Italie;Marche;C.I.F.A. di Pierella & Montapponi Snc;Jesi;cifapm.it;p.massimiliano@cifapm.it;Massimiliano Pierella;Socio, responsabile produzione alluminio;direct;Ancona;it;C.I.F.A. – vetro piano CIF Ancona, 0 % di acconto
+2026-12-30;Italie;Lazio;Dimensione Alluminio di Stefano Passeri;Roma;dimensionealluminio.it;stefano.passeri@dimensionealluminio.it;Stefano Passeri;Titolare;direct;Civitavecchia;it;Dimensione Alluminio – vetro piano CIF Civitavecchia, 0 % di acconto
+2026-12-30;France;Pays de la Loire;Akena Vérandas;Dompierre-sur-Yon;akena.com;d.rabiller@akena.com;Dany Rabiller;Directeur Général;direct;Montoir;fr;Akena Vérandas – verre plat CIF Montoir, 0 % d'acompte
+2026-12-30;France;Île-de-France;ALSEA;Gennevilliers;alsea.eu;brun@alsea.fr;Olivier Brun;Président;direct;Le Havre;fr;ALSEA – verre plat CIF Le Havre, 0 % d'acompte
+2026-12-30;France;Normandie;Alu Glass;Poilley;alu-glass.com;x.merlet@alu-glass.com;Xavier Merlet;Gérant;direct;Le Havre;fr;Alu Glass – verre plat CIF Le Havre, 0 % d'acompte
+2026-12-30;France;Occitanie;ASCO;Ceyras;asco-groupe.com;tp@asco34.fr;Thibault Périssé;Chef d'entreprise;direct;Sète;fr;ASCO – verre plat CIF Sète, 0 % d'acompte
+2026-12-30;France;Bretagne;Atlantem Industries;Noyal-Pontivy;atlantem.fr;psage@atlantem.fr;Patrick Sage;Directeur Commercial;direct;Montoir;fr;Atlantem – verre plat CIF Montoir, 0 % d'acompte
+2026-12-30;France;Pays de la Loire;Atlantique Ouvertures;Saint-Étienne-de-Montluc;atlantiqueouvertures.com;v.lebreton@atlouv.fr;Vincent Lebreton;Directeur Général;direct;Montoir;fr;Atlantique Ouvertures – verre plat CIF Montoir, 0 % d'acompte
+2026-12-30;France;Nouvelle-Aquitaine;Cancé;Nay;cance.fr;thomas.wattez@cance.com;Thomas Wattez;Directeur métier Activité Aluminium;direct;Bordeaux;fr;Cancé Alu – verre plat CIF Bordeaux, 0 % d'acompte
+2026-12-30;France;Occitanie;Castel Alu (Fayat Metal);Fleurance;castelalu.fayat.com;e.faugere@castelalu.fayat.com;Eric Faugère;Directeur Commercial;direct;Bordeaux;fr;Castel Alu – verre plat CIF Bordeaux, 0 % d'acompte
+2026-12-30;France;Nouvelle-Aquitaine;COVERIS;Le Haillan;coveris.fr;dthomasson@coveris.fr;Dominique Thomasson;Président;direct;Bordeaux;fr;COVERIS – verre plat CIF Bordeaux, 0 % d'acompte
+2026-12-30;France;Auvergne-Rhône-Alpes;Gifétal Aluminium;Civrieux;gifetal.fr;jeanluc.wagner@gifetal.fr;Jean-Luc Wagner;Président;direct;Fos-sur-Mer;fr;Gifétal – verre plat CIF Fos-sur-Mer, 0 % d'acompte
+2026-12-30;France;Grand Est;Grau Alu;Norroy-le-Veneur;graualu.com;gregory.brunet@graualu.com;Grégory Brunet;Gérant;direct;Dunkerque;fr;Grau Alu – verre plat CIF Dunkerque, 0 % d'acompte
+2026-12-30;France;Bretagne;Menuiserie Helleux;Fougères;helleux.fr;ahelleux@helleux.fr;Antoine Helleux;Gérant;direct;Montoir;fr;Menuiserie Helleux – verre plat CIF Montoir, 0 % d'acompte
+2026-12-30;France;Île-de-France;KTY;Chennevières-sur-Marne;kty.fr;c.mannenc@kty.fr;Christophe Mannenc;PDG;direct;Le Havre;fr;KTY – verre plat CIF Le Havre, 0 % d'acompte
+2026-12-30;France;Île-de-France;Mécanalu;Dourdan;mecanalu.com;steven.frelier@mecanalu.com;Steven Frelier;Directeur Commercial;direct;Le Havre;fr;Mécanalu – verre plat CIF Le Havre, 0 % d'acompte
+2026-12-30;France;Provence-Alpes-Côte d'Azur;MPS Menuiseries;Puget-sur-Argens;mpsmenuiseries.fr;direction@mps-menuiserie.fr;Nathalie Buisson;Présidente;direct;Fos-sur-Mer;fr;MPS Menuiseries – verre plat CIF Fos-sur-Mer, 0 % d'acompte
+2026-12-30;France;Occitanie;Novastruct France SAS;Vendargues;novastructeurope.fr;cyril.erout@novastructeurope.com;Cyril Erout;Directeur business développement;direct;Sète;fr;Novastruct – verre plat CIF Sète, 0 % d'acompte
+2026-12-30;France;Provence-Alpes-Côte d'Azur;Préfal;Mouans-Sartoux;prefal.fr;lgoossens@prefal.com;Laurent Goossens;Directeur Marketing et Commercial;direct;Fos-sur-Mer;fr;Préfal – verre plat CIF Fos-sur-Mer, 0 % d'acompte
+2026-12-30;France;Occitanie;Rouzes;Saint-Sulpice-sur-Lèze;rouzes.com;pj.rouzes@cloison.fr;Pierre-Jean Rouzes;Directeur;direct;Sète;fr;Rouzes – verre plat CIF Sète, 0 % d'acompte
+2026-12-30;France;Centre-Val de Loire;SMD Véranda;Boiscommun;smdveranda.com;g.durst@smd-veranda.com;Gwénaël Durst;Dirigeant;direct;Le Havre;fr;SMD Véranda – verre plat CIF Le Havre, 0 % d'acompte
+2026-12-30;France;Grand Est;Warsmann;Nouzonville;warsmann.fr;philippe.slezak@warsmann.fr;Philippe Slezak;Directeur Général;direct;Dunkerque;fr;Warsmann – verre plat CIF Dunkerque, 0 % d'acompte
+2026-12-30;France;Pays de la Loire;Gustave Rideau;La Roche-sur-Yon;gustaverideau.com;commercial@alu-rideau.fr;Stanley Rideau;Directeur Général (adresse commerciale indiquée pour lui);generic;Montoir;fr;Gustave Rideau – verre plat CIF Montoir, 0 % d'acompte
+2026-12-30;France;Grand Est;FBS Vérandas;Helstroff;fbs-verandas.fr;admin.fbs@fbsverandas.fr;Benoît Schemel;Dirigeant (adresse administration indiquée pour lui);generic;Dunkerque;fr;FBS Vérandas – verre plat CIF Dunkerque, 0 % d'acompte
+2026-12-30;France;Hauts-de-France;hOyez;Cappelle-en-Pévèle;hoyez.com;hoyez@hoyez.com;Laurent Thery;DG (adresse générale indiquée pour lui);generic;Dunkerque;fr;hOyez – verre plat CIF Dunkerque, 0 % d'acompte
+2026-12-30;Italie;Puglia;Glassfire Srl;Lecce;glassfire.it;commerciale@glassfire.it;;Ufficio commerciale;generic;Bari;it;Glassfire – vetro piano CIF Bari, 0 % di acconto
+2026-12-30;Italie;Lazio;MDM Sistemi Srl;Roma;mdmsistemi.com;commerciale@mdmsistemi.com;;Ufficio commerciale;generic;Civitavecchia;it;MDM Sistemi – vetro piano CIF Civitavecchia, 0 % di acconto
+2026-12-30;Italie;Lazio;WEESE (AB Class Srl);Roma;weese.it;info@weese.it;;;generic;Civitavecchia;it;WEESE – vetro piano CIF Civitavecchia, 0 % di acconto
+2026-12-30;Italie;Puglia;Quemme SpA;Manduria;quemme.it;info@quemme.it;;;generic;Bari;it;Quemme – vetro piano CIF Bari, 0 % di acconto
+2026-12-30;Italie;Lazio;SEPE Facade Technologies Srl;Roma;sepefacade.com;info@sepefacade.com;;;generic;Civitavecchia;it;SEPE Facade Technologies – vetro piano CIF Civitavecchia, 0 % di acconto
+2026-12-30;Italie;Umbria;INCAME Srl;Sant'Andrea delle Fratte (Perugia);incame.it;info@incame.it;;;generic;Livorno;it;INCAME – vetro piano CIF Livorno, 0 % di acconto
+2026-12-30;France;France métropolitaine;B'ALU;Iguerande;https://www.b-alu.fr/;bruno@b-alu-71.com;Bruno Russier;Président;direct;Fos-sur-Mer;fr;B'ALU : verre plat CIF Fos-sur-Mer, 0 % d'acompte
+2026-12-30;France;France métropolitaine;Cerenn;Levallois-Perret;https://cerenn.com/;echeroy@cerenn.com;Emmanuel Cheroy;Directeur agence Ile-de-France;direct;Le Havre;fr;Cerenn : verre plat CIF Le Havre, 0 % d'acompte
+2026-12-30;France;France métropolitaine;dani alu;Saint-Consorce;https://www.danialu.fr/;c.ottone@danialu.fr;Christophe Ottone;Business Developer - Responsable Pôle Garde-corps;direct;Fos-sur-Mer;fr;dani alu : verre plat CIF Fos-sur-Mer, 0 % d'acompte
+2026-12-30;France;France métropolitaine;DC (Océanis);Grandchamp-des-Fontaines;https://d-c.fr;arnaud.coric@dcprod.fr;Arnaud Coric;Responsable produit garde-corps;direct;Montoir;fr;DC (Océanis) : verre plat CIF Montoir, 0 % d'acompte
+2026-12-30;France;France métropolitaine;HP Fermetures et Menuiseries;Saint-Martin-de-Seignanx;https://www.fermetures-et-menuiseries.fr/;arc@peyrichou.com;Sylvain Casteran;Responsable technique / appro / projets;direct;Bordeaux;fr;HP Fermetures et Menuiseries : verre plat CIF Bordeaux, 0 % d'acompte
+2026-12-30;France;France métropolitaine;Orial;Origny-en-Thiérache;https://orial.tm.fr/;maximilien.senechal@orialpro.fr;Maximilien Senechal;Responsable R&D;direct;Dunkerque;fr;Orial : verre plat CIF Dunkerque, 0 % d'acompte
+2026-12-30;France;France métropolitaine;Géniès Créations;Monéteau;https://veranda-pergola-auxerre.fr/;genies@orange.fr;Sébastien Géniès;PDG;direct;Le Havre;fr;Géniès Créations : verre plat CIF Le Havre, 0 % d'acompte
+2026-12-30;France;France métropolitaine;Façades Ingénierie Construction (FIC);Draveil;https://www.fic-veolia.com/;micha.nikolic@veolia.com;Micha Nikolic;Directeur Général;direct;Le Havre;fr;Façades Ingénierie Construction (FIC) : verre plat CIF Le Havre, 0 % d'acompte
+2026-12-30;France;France métropolitaine;Paquet-Fontaine;Ivry-sur-Seine;https://www.ga.fr/;paquetfontaine@ga.fr;Florence Poirier;Assistante de direction;generic;Le Havre;fr;Paquet-Fontaine : verre plat CIF Le Havre, 0 % d'acompte
+2026-12-30;France;France métropolitaine;PMN (Groupe Roger Delattre);Lesquin;https://www.rogerdelattre.com/pmn;ddesmedt@pmn-59.fr;Delphine Desmedt;Assistante de direction;direct;Dunkerque;fr;PMN (Groupe Roger Delattre) : verre plat CIF Dunkerque, 0 % d'acompte
+2026-12-30;France;France métropolitaine;Menuiseries Nicolas;Lanvollon;http://menuiseriesnicolas.fr/;isabelle.guervilly@menuiseries-nicolas.fr;Isabelle Guervilly;Assistante de direction;direct;Montoir;fr;Menuiseries Nicolas : verre plat CIF Montoir, 0 % d'acompte
+2026-12-30;France;France métropolitaine;Maugin;Saint-Brevin-les-Pins;https://www.maugin.fr/;jrivasseau@maugin.fr;J. Rivasseau;;direct;Montoir;fr;Maugin : verre plat CIF Montoir, 0 % d'acompte
+2026-12-30;France;France métropolitaine;Vulcain;Paris / Grigny;https://vulcain-metal.com/;dircial@vulcain-metal.fr;;Direction commerciale;generic;Le Havre;fr;Vulcain : verre plat CIF Le Havre, 0 % d'acompte
+2026-12-30;France;France métropolitaine;WIBAIE;Cholet;https://www.wibaie.fr/;edith.chouteau@wibaie.fr;Edith Chouteau;Responsable Communication;direct;Montoir;fr;WIBAIE : verre plat CIF Montoir, 0 % d'acompte
+2026-12-30;France;France métropolitaine;Qovans;Falaise;https://qovans.com/;src@qovans.com;Philippe Meyran;Responsable R&D;direct;Le Havre;fr;Qovans : verre plat CIF Le Havre, 0 % d'acompte
+2026-12-30;France;France métropolitaine;Spacing;Fleurbaix;https://spacing.pro/;xavier.richard@spacing.pro;Xavier Richard;Président;direct;Dunkerque;fr;Spacing : verre plat CIF Dunkerque, 0 % d'acompte
+2026-12-30;France;France métropolitaine;Atelier Interior;Paris;https://www.interior.fr/;interior@interior.fr;Jean-Paul Lavergne;Président du Conseil d'Administration;generic;Le Havre;fr;Atelier Interior : verre plat CIF Le Havre, 0 % d'acompte
+2026-12-30;France;France métropolitaine;K•LINE;Les Herbiers;https://www.k-line.fr/;k-line@k-line.fr;Benoit Fabre;Directeur de la publication;generic;Montoir;fr;K•LINE : verre plat CIF Montoir, 0 % d'acompte
+2026-12-30;France;France métropolitaine;Le Nouy;Briec;https://www.lenouy.com/;contact@lenouy.com;;;generic;Montoir;fr;Le Nouy : verre plat CIF Montoir, 0 % d'acompte
+2026-12-30;France;France métropolitaine;Radenne;Neuvy-Grandchamp;https://www.radenne.fr/;contact@radenne.fr;;;generic;Fos-sur-Mer;fr;Radenne : verre plat CIF Fos-sur-Mer, 0 % d'acompte
+2026-12-30;France;France métropolitaine;AFD Vérandas;La Châtre;https://www.afd-verandas.com/;lachatre@afd-verandas.com;;;generic;Montoir;fr;AFD Vérandas : verre plat CIF Montoir, 0 % d'acompte
+2026-12-30;France;France métropolitaine;Somalu;Castres;https://www.somalu.com/;contact@somalu.com;Christophe Gaffie;Responsable de la publication;generic;Sète;fr;Somalu : verre plat CIF Sète, 0 % d'acompte
+2026-12-30;France;France métropolitaine;2MA2P;Saint-Nazaire;https://www.2ma2p.fr/;contact@2ma2p.fr;;;generic;Montoir;fr;2MA2P : verre plat CIF Montoir, 0 % d'acompte
+2026-12-30;France;France métropolitaine;Bieber;Saint-André-de-Cubzac;https://www.menuiseries-bieber.com/;info@bieber-eu.com;Régis Daprela;Directeur de la publication;generic;Bordeaux;fr;Bieber : verre plat CIF Bordeaux, 0 % d'acompte
+2026-12-30;France;France métropolitaine;Boulangeot;Pont-Saint-Pierre;https://www.boulangeot.fr/fr/;info@boulangeot.fr;;;generic;Le Havre;fr;Boulangeot : verre plat CIF Le Havre, 0 % d'acompte
+2026-12-30;France;France métropolitaine;C2R;Miramont-de-Guyenne;https://www.menuiserie-c2r.fr/;marketing@c2r-sa.com;Ludovic Joubert;Président / Directeur Général;generic;Bordeaux;fr;C2R : verre plat CIF Bordeaux, 0 % d'acompte
+2026-12-30;France;France métropolitaine;Concept Alu;Les Herbiers;https://www.conceptalu.com/;contact@conceptalu.com;Yoann Arrivé;Président;generic;Montoir;fr;Concept Alu : verre plat CIF Montoir, 0 % d'acompte
+2026-12-30;France;France métropolitaine;Alugarde (DZ Aluminium);Geispolsheim;https://www.alugarde.fr/;contact@alugarde.fr;;;generic;Dunkerque;fr;Alugarde (DZ Aluminium) : verre plat CIF Dunkerque, 0 % d'acompte
+2026-12-30;France;France métropolitaine;FIMAT;La Seyne-sur-Mer;https://fimatfrance.fr/;contact@fimatfrance.fr;Vincent Thibaudat;Directeur de la publication;generic;Fos-sur-Mer;fr;FIMAT : verre plat CIF Fos-sur-Mer, 0 % d'acompte
+2026-12-30;France;France métropolitaine;KARLA;Saint-Jean-de-Thouars;https://www.karla.fr/;info@karla.fr;;;generic;Montoir;fr;KARLA : verre plat CIF Montoir, 0 % d'acompte
+2026-12-30;France;France métropolitaine;MTechBuild;Luçon;https://www.mtechbuild.fr/;contact@mtechbuild.fr;Franck Champain;Directeur de la publication;generic;Montoir;fr;MTechBuild : verre plat CIF Montoir, 0 % d'acompte
+2026-12-30;France;France métropolitaine;SOS Murs-Rideaux;Sucy-en-Brie;https://www.sos-murs-rideaux.com/;contact@sos-murs-rideaux.com;;;generic;Le Havre;fr;SOS Murs-Rideaux : verre plat CIF Le Havre, 0 % d'acompte
+2026-12-30;France;France métropolitaine;Partena;Saint-Denis;https://www.partena-sas.com/;contact@partena-sas.com;Loïc Lagoutte;Directeur de la publication;generic;Le Havre;fr;Partena : verre plat CIF Le Havre, 0 % d'acompte
+2026-12-30;France;France métropolitaine;Royo Aluminium;Vias / Béziers;https://www.royoaluminium.fr/;contact@royoaluminium.fr;Noel Royo;Responsable de publication;generic;Sète;fr;Royo Aluminium : verre plat CIF Sète, 0 % d'acompte
+2026-12-30;France;France métropolitaine;SAB Diffusion;Gallardon;https://www.sabdiffusion.com/;adv@sabdiffusion.com;;;generic;Le Havre;fr;SAB Diffusion : verre plat CIF Le Havre, 0 % d'acompte
+2026-12-30;France;France métropolitaine;SECOM Alu;La Mothe-Achard;https://www.secomalu.com/;secretariat@secomalu.com;David Sorin;Responsable de la publication;generic;Montoir;fr;SECOM Alu : verre plat CIF Montoir, 0 % d'acompte
+2026-12-30;France;France métropolitaine;Seralu;Mouchamps;https://seralu.com/;contact@seralu.com;;;generic;Montoir;fr;Seralu : verre plat CIF Montoir, 0 % d'acompte
+2026-12-30;France;France métropolitaine;Millet;Bressuire;https://www.groupe-millet.com/;communication@groupe-mi.com;Fabrice Millet;Directeur de publication;generic;Montoir;fr;Millet : verre plat CIF Montoir, 0 % d'acompte
+2026-12-30;France;France métropolitaine;Ravoux SAS;Saint-Laurent-d'Agny;;ravouxsas@gmail.com;Franck Ravoux;Dirigeant;direct;Fos-sur-Mer;fr;Ravoux SAS : verre plat CIF Fos-sur-Mer, 0 % d'acompte
+2026-12-30;Italie;Abruzzo;Alluminio Val Vibrata;Sant'Omero (TE);https://www.alluminiovalvibrata.it/;info@alluminiovalvibrata.it;Vittorio Di Emidio;Amministratore;generic;Ancona;it;Alluminio Val Vibrata: vetro piano CIF Ancona, 0 % di acconto
+2026-12-30;Italie;Puglia;Attolico Group;Bari (BA);https://www.attolicogroup.it/;info@attolicogroup.it;;;generic;Bari;it;Attolico Group: vetro piano CIF Bari, 0 % di acconto
+2026-12-30;Italie;Campania;Bennato sas;Sarno (SA);https://unicmi.it/societa-affiliata/bennato-sas/;info@bennatosas.it;;;generic;Salerno;it;Bennato sas: vetro piano CIF Salerno, 0 % di acconto
+2026-12-30;Italie;Campania;C.I.A.L.P.;Morcone (BN);https://www.cialp.it/;info@cialp.it;;;generic;Napoli;it;C.I.A.L.P.: vetro piano CIF Napoli, 0 % di acconto
+2026-12-30;Italie;Lazio;C.I.S.M.E.R.;Cisterna di Latina (LT);https://www.cismer.it/;info@cismer.it;;;generic;Civitavecchia;it;C.I.S.M.E.R.: vetro piano CIF Civitavecchia, 0 % di acconto
+2026-12-30;Italie;Lazio;CSM Infissi (Centro Serrature Minerva);Roma (RM);https://www.csmdiegoceliinfissi.it/;info@csmdiegoceli.it;Diego Celi;Titolare;generic;Civitavecchia;it;CSM Infissi: vetro piano CIF Civitavecchia, 0 % di acconto
+2026-12-30;Italie;Sicilia;Cianciolo Group;Palermo (PA);https://unicmi.it/societa-affiliata/cianciolo-group-srl/;info@cianciologroup.com;;;generic;Palermo;it;Cianciolo Group: vetro piano CIF Palermo, 0 % di acconto
+2026-12-30;Italie;Campania;CMA srl;Vitulazio (CE);https://www.cma.srl/;info@cma.srl;;;generic;Napoli;it;CMA srl: vetro piano CIF Napoli, 0 % di acconto
+2026-12-30;Italie;Calabria;Coges Infissi;Acri (CS);https://www.cogesinfissi.it/;info@cogesinfissi.it;;;generic;Gioia Tauro;it;Coges Infissi: vetro piano CIF Gioia Tauro, 0 % di acconto
+2026-12-30;Italie;Toscana;Co.me.a;Asciano (SI);https://www.comeasiena.it/;info@comeasiena.it;;;generic;Livorno;it;Co.me.a: vetro piano CIF Livorno, 0 % di acconto
+2026-12-30;Italie;Campania;Cosmai Design;Ariano Irpino (AV);https://www.cosmaidesign.it/;info@cosmaidesign.it;;;generic;Napoli;it;Cosmai Design: vetro piano CIF Napoli, 0 % di acconto
+2026-12-30;Italie;Campania;Di Monaco Serramenti;Castel di Sasso (CE);https://unicmi.it/societa-affiliata/di-monaco-serramenti-srl/;dimonacoserramenti@libero.it;;;generic;Napoli;it;Di Monaco Serramenti: vetro piano CIF Napoli, 0 % di acconto
+2026-12-30;Italie;Puglia;Euroinfissi;Massafra (TA);https://www.euroinfissisrl.com/;info@euroinfissisrl.com;;;generic;Bari;it;Euroinfissi: vetro piano CIF Bari, 0 % di acconto
+2026-12-30;Italie;Umbria;Fa.Bell. Serramenti;Panicale (PG);https://www.fabellserramenti.it/;info@fabellserramenti.it;Alberto Bellucci;Fondatore;generic;Civitavecchia;it;Fa.Bell. Serramenti: vetro piano CIF Civitavecchia, 0 % di acconto
+2026-12-30;Italie;Umbria;IMA srl;Pantalla di Todi (PG);https://www.ima-serramenti.com/;info@ima-serramenti.com;;;generic;Civitavecchia;it;IMA srl: vetro piano CIF Civitavecchia, 0 % di acconto
+2026-12-30;Italie;Marche;Infissi Falcetelli;Filottrano (AN);https://www.infissifalcetelli.it/;info@infissifalcetelli.it;;;generic;Ancona;it;Infissi Falcetelli: vetro piano CIF Ancona, 0 % di acconto
+2026-12-30;Italie;Marche;ISA spa;Calcinelli (PU);https://www.isainfissi.com/;isaspa@isainfissi.com;;;generic;Ancona;it;ISA spa: vetro piano CIF Ancona, 0 % di acconto
+2026-12-30;Italie;Campania;Kinertek;Benevento (BN);https://www.kinertek.it/;info@kinertek.it;;;generic;Napoli;it;Kinertek: vetro piano CIF Napoli, 0 % di acconto
+2026-12-30;Italie;Lazio;Luxury Windows Italia;Roma (RM);https://unicmi.it/societa-affiliata/luxury-windows-srl/;info@luxwin.it;;;generic;Civitavecchia;it;Luxury Windows Italia: vetro piano CIF Civitavecchia, 0 % di acconto
+2026-12-30;Italie;Lazio;Vetreria Mariani Nello;Alatri (FR);https://unicmi.it/societa-affiliata/mariani-nello-c-snc-di-mariani-f-e-m/;info@serramentimarianinello.it;;;generic;Napoli;it;Vetreria Mariani Nello: vetro piano CIF Napoli, 0 % di acconto
+2026-12-30;Italie;Lazio;Mercuri Costruzioni;Roma (RM);https://unicmi.it/societa-affiliata/mercuri-costruzioni-srl/;mercuri.fausto@gmail.com;Fausto Mercuri;indirizzo nominativo;direct;Civitavecchia;it;Mercuri Costruzioni: vetro piano CIF Civitavecchia, 0 % di acconto
+2026-12-30;Italie;Umbria;Metal Ter;Avigliano Umbro (TR);https://www.metalterinfissi.it/;info@metalterinfissi.it;;;generic;Civitavecchia;it;Metal Ter: vetro piano CIF Civitavecchia, 0 % di acconto
+2026-12-30;Italie;Campania;Metalmarano;Montemarano (AV);https://unicmi.it/societa-affiliata/metalmarano-srl/;info@metalmarano.com;;;generic;Salerno;it;Metalmarano: vetro piano CIF Salerno, 0 % di acconto
+2026-12-30;Italie;Toscana;MP Esco;Piombino (LI);https://www.mpescosrl.it/;info@mpescosrl.it;;;generic;Livorno;it;MP Esco: vetro piano CIF Livorno, 0 % di acconto
+2026-12-30;Italie;Abruzzo;Nori Systems;Teramo (TE);https://www.norisystems.it/;info@norisystems.it;Giovanni Nori;Fondatore;generic;Ancona;it;Nori Systems: vetro piano CIF Ancona, 0 % di acconto
+2026-12-30;Italie;Toscana;Nuova ICAV;Massarosa (LU);https://www.icav.it/;info@icav.it;;;generic;Livorno;it;Nuova ICAV: vetro piano CIF Livorno, 0 % di acconto
+2026-12-30;Italie;Abruzzo;Odoardi Pietro & C.;Montesilvano (PE);https://www.odoardi.it/;serramenti@odoardi.it;Cristian Odoardi;Amministratore;generic;Ancona;it;Odoardi Pietro & C.: vetro piano CIF Ancona, 0 % di acconto
+2026-12-30;Italie;Abruzzo;Panella & Di Iorio;Cappelle sul Tavo (PE);https://www.panellaediiorio.it/;info@panellaediiorio.it;;;generic;Ancona;it;Panella & Di Iorio: vetro piano CIF Ancona, 0 % di acconto
+2026-12-30;Italie;Marche;Papi snc;Trecastelli (AN);https://unicmi.it/societa-affiliata/papi-snc-di-papi-damiano-e-muscaridola-luca/;info@papisnc.it;Damiano Papi;Socio;generic;Ancona;it;Papi snc: vetro piano CIF Ancona, 0 % di acconto
+2026-12-30;Italie;Calabria;Persit;Gioia Tauro (RC);https://unicmi.it/societa-affiliata/persit-srl/;info@persit.it;;;generic;Gioia Tauro;it;Persit: vetro piano CIF Gioia Tauro, 0 % di acconto
+2026-12-30;Italie;Toscana;Polistamp Infissi;Pratovecchio Stia (AR);https://www.polistampinfissi.it/;info@polistamp.com;;;generic;Livorno;it;Polistamp Infissi: vetro piano CIF Livorno, 0 % di acconto
+2026-12-30;Italie;Sicilia;Raimondi sas;San Filippo del Mela (ME);https://unicmi.it/societa-affiliata/raimondi-sas-di-raimondi-sebastiano-c/;info@raimondisas.com;Sebastiano Raimondi;Titolare;generic;Catania;it;Raimondi sas: vetro piano CIF Catania, 0 % di acconto
+2026-12-30;Italie;Marche;SAF Serramenti;Falconara Marittima (AN);https://www.safserramenti.com/;info@safserramenti.com;;;generic;Ancona;it;SAF Serramenti: vetro piano CIF Ancona, 0 % di acconto
+2026-12-30;Italie;Lazio;Edimm;Roma (RM);https://www.produzioneinfissiroma.it/;info@produzioneinfissiroma.it;;;generic;Civitavecchia;it;Edimm: vetro piano CIF Civitavecchia, 0 % di acconto
+2026-12-30;Italie;Emilia-Romagna;Vetreria Barani;Fiorenzuola d'Arda (PC);https://www.vetreriabarani.com/;info@vetreriabarani.it;;;generic;Genova;it;Vetreria Barani: vetro piano CIF Genova, 0 % di acconto
+2026-12-30;Italie;Lombardia;Vetreria Busnelli;Lissone (MB);https://www.vetreriabusnelli.it/;info@vetreriabusnelli.it;;;generic;Genova;it;Vetreria Busnelli: vetro piano CIF Genova, 0 % di acconto
+2026-12-30;Italie;Lombardia;Specialvetroserramenti;Solaro (MI);https://www.specialvetroserramenti.it/;info@specialvetroserramenti.it;;;generic;Genova;it;Specialvetroserramenti: vetro piano CIF Genova, 0 % di acconto
+2026-12-30;Italie;Veneto;Intercom spa;Cittadella (PD);https://www.intercomfacades.com/;info@intercomfacades.com;Andrea Bordignon;CEO-President;generic;Venezia;it;Intercom spa: vetro piano CIF Venezia, 0 % di acconto
+2026-12-30;Italie;Veneto;IALC Serramenti;Romano d'Ezzelino (VI);https://www.ialc.it/;commerciale@ialc.it;;;generic;Venezia;it;IALC Serramenti: vetro piano CIF Venezia, 0 % di acconto
+2026-12-30;Italie;Trentino-Alto Adige;Oros srl;Trento (TN);https://www.oros-srl.it/;info@oros-srl.it;;;generic;Venezia;it;Oros srl: vetro piano CIF Venezia, 0 % di acconto
+2026-12-30;Italie;Veneto;Base spa;Bassano del Grappa (VI);https://www.baseserramenti.com/;commerciale@baseserramenti.com;;;generic;Venezia;it;Base spa: vetro piano CIF Venezia, 0 % di acconto
+2026-12-30;Italie;Friuli-Venezia Giulia;Pavarin srl;Pasiano di Pordenone (PN);https://www.pavarin.it/;info@pavarin.it;;;generic;Venezia;it;Pavarin srl: vetro piano CIF Venezia, 0 % di acconto
+2026-12-30;Italie;Friuli-Venezia Giulia;Toffoli Serramenti;Varmo (UD);https://www.toffoliserramenti.com/;info@toffoliserramenti.com;Igor Toffoli;CEO;generic;Trieste;it;Toffoli Serramenti: vetro piano CIF Trieste, 0 % di acconto
+2026-12-30;Italie;Friuli-Venezia Giulia;Seretti srl;San Giorgio di Nogaro (UD);https://www.seretti.it/;info@seretti.it;;;generic;Trieste;it;Seretti srl: vetro piano CIF Trieste, 0 % di acconto
+2026-12-30;Italie;Friuli-Venezia Giulia;Zuanelli Serramenti;Trieste (TS);https://www.zuanelliserramenti.it/;info@zuanelliserramenti.it;;;generic;Trieste;it;Zuanelli Serramenti: vetro piano CIF Trieste, 0 % di acconto
+2026-12-30;Italie;Liguria;Wingeco;Genova (GE);https://www.wingeco.it/;info@wingeco.it;;;generic;Genova;it;Wingeco: vetro piano CIF Genova, 0 % di acconto
+2026-12-30;Italie;Emilia-Romagna;New Time spa;Forlì (FC);https://www.newtimegroup.it/;contatti@newtimegroup.it;Paolo Cimatti;CEO;generic;Ravenna;it;New Time spa: vetro piano CIF Ravenna, 0 % di acconto
+2026-12-30;Italie;Lombardia;Thema srl;Verano Brianza (MB);https://www.th-italia.com/;info@th-italia.com;;;generic;Genova;it;Thema srl: vetro piano CIF Genova, 0 % di acconto
+2026-12-30;Italie;Veneto;Zandarin Group;Tombolo (PD);https://www.zandaringroup.com/;info@zandaringroup.com;;;generic;Venezia;it;Zandarin Group: vetro piano CIF Venezia, 0 % di acconto
+2026-12-30;Italie;Lombardia;Carlo Nobili;Seveso (MB);https://www.carlonobili.it/;commerciale@carlonobili.it;;;generic;Genova;it;Carlo Nobili: vetro piano CIF Genova, 0 % di acconto
+2026-12-30;Italie;Lombardia;Riboldi srl;Lissone (MB);https://unicmi.it/societa-affiliata/riboldi-srl/;info@riboldiserramenti.com;;;generic;Genova;it;Riboldi srl: vetro piano CIF Genova, 0 % di acconto
